@@ -12,4 +12,4 @@ Trabajo práctico integrador (UADE) enfocado en el caso de la editorial **ACME**
 - Comparación de modelos predictivos para `bayes_average` (Regresión Lineal, Árbol de Decisión y baseline).
 
 ## Archivos
-- `Analisis_BoardGameGeek_TPI.ipynb`
+- `Análisis_de_BoardGameGeek_TPI.ipynb`
